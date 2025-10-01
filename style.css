@@ -1,0 +1,404 @@
+/* PALETA DE CORES PIXEL ART:
+   Fundo: #222 (Preto Escuro)
+   Destaque/Ação: #FF00FF (Magenta Elétrico)
+   Texto: #00FFFF (Ciano Elétrico)
+   Contraste: #FFFF00 (Amarelo Vivo)
+*/
+
+/* ======================================= */
+/* ESTILOS GERAIS E RESET */
+/* ======================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Press Start 2P', cursive;
+    /* Sombras de texto para o efeito 3D/Arcade */
+    text-shadow: 2px 2px #000; 
+}
+
+body {
+    background-color: #222;
+    color: #00FFFF; 
+}
+
+/* Reutilizáveis */
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 4%; 
+}
+
+.flex {
+    display: flex;
+}
+
+section {
+    padding: 80px 4%; 
+}
+
+/* Imagens com renderização pixelizada */
+.pixel-img {
+    image-rendering: pixelated; 
+}
+
+/* Títulos das Seções */
+h2.titulo {
+    color: #FFFF00;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 50px;
+    text-shadow: 3px 3px #FF00FF;
+}
+
+h2.titulo span {
+    color: #FF00FF;
+}
+
+/* ======================================= */
+/* BOTÃO PADRÃO (Estilo Arcade) */
+/* ======================================= */
+.btn-padrao button {
+    padding: 12px 30px;
+    font-size: 14px;
+    font-weight: 400;
+    background-color: #FF00FF; /* Magenta Elétrico */
+    color: #000;
+    border: 4px solid #FFFF00; /* Borda amarela forte */
+    border-radius: 0; 
+    cursor: pointer;
+    transition: background-color .1s, transform .1s;
+    box-shadow: 4px 4px 0 #000; /* Sombra de bloco */
+}
+
+.btn-padrao button:hover {
+    background-color: #FFFF00; 
+    color: #FF00FF;
+    transform: translate(2px, 2px); /* Efeito de "apertar" o botão */
+    box-shadow: 2px 2px 0 #000;
+}
+
+/* ======================================= */
+/* CABEÇALHO (HEADER) */
+/* ======================================= */
+header {
+    padding: 20px 0;
+}
+
+header > .interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 40px;
+}
+
+header a {
+    color: #00FFFF;
+    text-decoration: none;
+    transition: color .2s;
+    font-size: 14px;
+}
+
+header a:hover {
+    color: #FF00FF;
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+.btn-contato.btn-padrao button {
+    /* Ajuste para o botão do menu */
+    padding: 8px 20px;
+    font-size: 12px;
+    background-color: transparent;
+    border: 2px solid #FF00FF;
+    color: #FF00FF;
+    box-shadow: none;
+}
+.btn-contato.btn-padrao button:hover {
+    background-color: #FF00FF;
+    color: #222;
+    transform: none;
+}
+
+
+/* ======================================= */
+/* TOPO DO SITE (HERO) */
+/* ======================================= */
+section.topo-do-site {
+    padding: 80px 4% 120px 4%;
+    height: auto;
+}
+
+section.topo-do-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.txt-topo-site h1 {
+    color: #FFFF00; 
+    font-size: 28px;
+    line-height: 40px;
+    text-shadow: 4px 4px #FF00FF; 
+    margin-bottom: 20px;
+}
+
+.txt-topo-site h1 span {
+    color: #FF00FF;
+}
+
+.txt-topo-site p {
+    margin: 20px 0 40px 0;
+    font-size: 12px;
+    color: #00FFFF;
+}
+
+.img-topo-site img {
+    height: 350px;
+    width: auto;
+    border: 8px solid #FF00FF; 
+    box-shadow: 8px 8px 0 #FFFF00; 
+}
+
+
+/* ======================================= */
+/* SEÇÃO ESPECIALIDADES (SKILLS) */
+/* ======================================= */
+
+section.especialidades {
+    background-color: #333; 
+}
+
+section.especialidades .flex {
+    gap: 30px;
+    justify-content: center;
+}
+
+.box-especialidade {
+    padding: 20px;
+    margin-top: 20px;
+    transition: background-color .2s;
+    flex: 1;
+    min-width: 250px;
+    background-color: #444; 
+    border: 3px solid #00FFFF;
+    box-shadow: 4px 4px 0 #00FFFF;
+}
+
+.box-especialidade i {
+    font-size: 40px;
+    color: #FF00FF;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.box-especialidade h3 {
+    font-size: 14px;
+    margin: 15px 0;
+    color: #FFFF00;
+}
+
+.box-especialidade p {
+    font-size: 10px;
+    line-height: 14px;
+}
+
+.box-especialidade:hover {
+    background-color: #555;
+    box-shadow: 4px 4px 0 #FFFF00; 
+    border-color: #FFFF00;
+}
+
+
+/* ======================================= */
+/* SEÇÃO SOBRE MIM */
+/* ======================================= */
+
+section.sobre .flex {
+    align-items: flex-start;
+    gap: 80px;
+}
+
+.img-sobre img {
+    max-width: 300px;
+    height: auto;
+    border: 6px solid #FF00FF;
+    box-shadow: 6px 6px 0 #00FFFF;
+}
+
+.txt-sobre {
+    color: #00FFFF;
+}
+
+.txt-sobre h2 {
+    text-align: left;
+    font-size: 24px;
+    text-shadow: 3px 3px #FF00FF;
+    margin-bottom: 20px;
+}
+
+.txt-sobre p {
+    margin: 15px 0;
+    font-size: 12px;
+    line-height: 20px;
+}
+
+.txt-sobre span {
+    color: #FF00FF;
+}
+
+.btn-social button {
+    width: 45px;
+    height: 45px;
+    border-radius: 0;
+    background-color: #FF00FF;
+    color: #000;
+    font-size: 20px;
+    border: 3px solid #FFFF00;
+    margin-right: 10px;
+    box-shadow: 3px 3px 0 #000;
+}
+
+.btn-social button:hover {
+    background-color: #FFFF00;
+    color: #FF00FF;
+    transform: translate(1px, 1px);
+}
+
+/* ======================================= */
+/* SEÇÃO PORTFÓLIO (PROJETOS) */
+/* ======================================= */
+
+section.portfolio {
+    background-color: #222; 
+    padding-bottom: 50px;
+}
+
+section.portfolio .flex.projetos {
+    flex-wrap: wrap; 
+    gap: 40px;
+    justify-content: center;
+}
+
+.img-port {
+    width: 350px; 
+    height: 250px; 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    cursor: pointer;
+    border: 4px solid #FFFF00; 
+    box-shadow: 6px 6px 0 #FF00FF; 
+    transition: transform .1s, box-shadow .1s;
+    image-rendering: pixelated; 
+}
+
+.img-port:hover {
+    transform: translate(3px, 3px); 
+    box-shadow: 3px 3px 0 #FF00FF; 
+    border-color: #FF00FF; 
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); 
+    color: #FFFF00;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0; 
+    transition: opacity .3s;
+    text-align: center;
+    border: 4px solid #00FFFF; 
+}
+
+.img-port:hover .overlay {
+    opacity: 1; 
+}
+
+.btn-ver-mais {
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* ======================================= */
+/* RODAPÉ (FOOTER) */
+/* ======================================= */
+
+footer {
+    padding: 30px 4%;
+    background-color: #111;
+    border-top: 4px solid #FF00FF;
+}
+
+footer .flex {
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column; /* Coloca os blocos um abaixo do outro no rodapé */
+}
+
+footer .line-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.logo-footer img {
+    height: 30px;
+}
+
+.btn-social-footer button {
+    width: 35px;
+    height: 35px;
+    border-radius: 0;
+    background-color: #555;
+    color: #00FFFF;
+    font-size: 16px;
+    margin-left: 8px;
+    border: 2px solid #00FFFF;
+    box-shadow: 1px 1px 0 #000;
+}
+
+.btn-social-footer button:hover {
+    background-color: #00FFFF;
+    color: #222;
+}
+
+footer .borda {
+    border-top: 2px solid #FFFF00;
+    padding-top: 15px;
+    margin-top: 15px;
+    display: block;
+    text-align: center;
+    font-size: 10px;
+}
+
+footer p {
+    font-size: 10px;
+    color: #555;
+    width: 100%;
+    text-align: center;
+}
+
+footer p a {
+    color: #FFFF00;
+    text-decoration: none;
+}
